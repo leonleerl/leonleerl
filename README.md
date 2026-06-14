@@ -29,4 +29,4 @@ Here are some ideas to get you started:
 
 - 🔐 I'm learning Smart Contract and modern Web3 techs
 
-- ⚡ Fun fact: Multilingual - Chinese, English, Japanese and Spanish
+- ⚡ Fun fact - Speak English, Chinese Mandarin, Japanese and Spanish
